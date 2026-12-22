@@ -1,0 +1,4 @@
+/data/model_ready.csv
+/data/model_ready_multi_horizon.csv
+/results/predicted_vs_actual.png
+/results/scatter_actual_vs_predicted.png

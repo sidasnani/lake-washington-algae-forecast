@@ -1,0 +1,22 @@
+LAKE WASHINGTON 1/3/5-DAY EXTENSION - STEP 2 TARGET AUDIT
+Targets were joined by exact calendar date from data/clean_daily.csv.
+Features use only forecast-start-date or earlier observations.
+Rows with missing start-date features were excluded after history construction.
+Feature-complete origin rows: 1756
+Feature columns: chlorophyll, chlorophyll_lag1, chlorophyll_lag2, chlorophyll_lag3, chlorophyll_3d_avg, chlorophyll_7d_avg, water_temp, tmax_c, tmin_c, rain_mm, wind_m_s, day_of_year, month
+
+Horizon | Eligible rows | Date range | Date gaps > 1 day
+1 day | 1728 | 2021-02-15 to 2026-11-22 | 29
+3 day | 1696 | 2021-02-15 to 2026-11-20 | 42
+5 day | 1684 | 2021-02-15 to 2026-11-18 | 55
+
+Hand-checks (first, middle, last eligible origin per horizon):
+1d: 2021-02-15 -> 2021-02-16 = 1.010000 ug/L
+1d: 2024-02-26 -> 2024-02-27 = 1.346667 ug/L
+1d: 2026-11-22 -> 2026-11-23 = 1.010000 ug/L
+3d: 2021-02-15 -> 2021-02-18 = 0.930000 ug/L
+3d: 2024-02-29 -> 2024-03-03 = 1.060000 ug/L
+3d: 2026-11-20 -> 2026-11-23 = 1.010000 ug/L
+5d: 2021-02-15 -> 2021-02-20 = 1.050000 ug/L
+5d: 2024-02-29 -> 2024-03-05 = 1.473333 ug/L
+5d: 2026-11-18 -> 2026-11-23 = 1.010000 ug/L

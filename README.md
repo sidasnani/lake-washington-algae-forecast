@@ -1,18 +1,16 @@
-# Forecasting Algal Blooms in Lake Washington with Satellite Imagery and Machine Learning
+# Lake Washington Chlorophyll Forecast
 
 ## Problem
 
-Harmful algal blooms can close beaches, threaten drinking water, and kill fish,
-but warnings for Lake Washington often come only after a bloom has been
-observed. By that point, people may already have entered the water. Cyanobacteria
-can produce toxins that sicken people and dogs, and decomposing blooms can deplete
-oxygen in the lake.
+Harmful algal blooms can affect recreation, drinking water, and lake life. A
+forecast could help lake users and managers prepare, but it must be evaluated
+carefully before it can support warnings.
 
 ## Goal
 
-Build a practical project that forecasts Lake Washington's algae levels before a
-bloom occurs. The intended result is a few days of warning for swimmers, dog
-owners, lake managers, and other people who use the lake.
+Build a research prototype that forecasts Lake Washington chlorophyll levels
+one, three, and five days ahead, and evaluates whether those forecasts add value
+over simple baselines.
 
 This project is not an official bloom-warning system. It is a research and
 demonstration project with a fully documented data pipeline and transparent
@@ -20,47 +18,55 @@ evaluation.
 
 ## Approach
 
-The project will predict chlorophyll-a, a standard measure of algae, one, three,
-and five days ahead, and classify whether a bloom is likely. The planned model
-will combine:
+The prototype predicts chlorophyll, a sensor-based indicator of algae, one,
+three, and five days ahead. It uses:
 
-- Sentinel-2 satellite imagery
 - Near-continuous readings from King County monitoring buoys
 - NOAA weather observations
 
-The analysis will compute satellite indices such as NDCI and the Floating Algae
-Index, match satellite observations to buoy readings by date and location, and
-compare Random Forest and XGBoost models with simpler baselines.
-
-The current implementation uses King County buoy measurements and NOAA weather
-data. Data cleaning and exact date alignment are complete, and satellite imagery
-and the longer-range forecast targets are planned additions.
+The current implementation uses King County buoy measurements, NOAA weather,
+past chlorophyll, and calendar features. Satellite imagery, satellite indices,
+and XGBoost are not part of the current models.
 
 ## Evaluation
 
-Models will be tested on held-out years to check how well they generalize to
-conditions they did not see during training. The initial study period is
-2021–2026, with chronological train/test splits used instead of randomly mixing
-dates.
+The 1/3/5-day extension uses a chronological held-out test period beginning
+September 28, 2025. Targets are matched to exact calendar dates, and training
+labels that cross the test boundary are excluded.
 
-Measured results will be reported for:
+The held-out evaluation compares persistence, a monthly seasonal average, and
+Random Forest on the same test dates for each horizon. Persistence predicts
+that chlorophyll will stay at its forecast-start reading.
 
-- Chlorophyll-a regression R² and RMSE
-- Bloom classification precision, recall, F1 score, and confusion matrix
-- Persistence and seasonal-average baselines
+| Horizon | Test forecasts | Random Forest R² | Random Forest RMSE (ug/L) | Random Forest warning F1 | Persistence RMSE (ug/L) | Persistence F1 |
+|---|---:|---:|---:|---:|---:|---:|
+| 1 day | 343 | 0.883 | 0.503 | 0.796 | 0.517 | 0.841 |
+| 3 days | 335 | 0.693 | 0.821 | 0.713 | 0.883 | 0.714 |
+| 5 days | 330 | 0.606 | 0.931 | 0.711 | 1.066 | 0.675 |
 
-The target goals for the project are an R² of at least 0.60 for chlorophyll-a
-and an F1 score of at least 0.70 for bloom classification. These are development
-targets, not measured results. No forecast or classification metrics have been
-reported until the completed analysis is evaluated on held-out data.
+The project’s development targets are R² >= 0.60 and F1 >= 0.70. Random Forest
+met both targets at all three horizons on this test period; the 5-day scores
+were close to those targets. It had lower RMSE than persistence at all
+horizons, but warning F1 was lower at 1 day, nearly tied at 3 days, and higher
+at 5 days. Forecast errors generally grow with the horizon, and the largest
+errors show that high chlorophyll readings can be underestimated.
+The monthly seasonal-average baseline had higher RMSE at every horizon; its
+full regression and warning scores are in the detailed metrics report.
+
+Warning scores use a fixed 2.36 ug/L project cutoff. This is not an official
+bloom or health-warning threshold, and the extension does not establish that
+the cutoff was derived from training data only. Results are from one held-out
+period and do not establish reliable public warnings. See
+`results/phase_2_extension_metrics.txt` for detailed scores and confusion
+counts, and `results/phase_2_extension_summary_analysis.md` for the full
+analysis and limitations.
 
 ## Why it matters
 
-The project combines public satellite, buoy, and weather data rather than
+The current prototype combines public buoy and weather data rather than
 depending on expensive monitoring equipment. If the approach proves useful, the
-same general workflow could be adapted to other lakes. It could also help make
-the relationship between weather, lake conditions, and satellite observations
-clearer and easier to study.
+same general workflow could be adapted to other lakes. Satellite data is a
+possible future addition, not part of the current model.
 
 ## Current progress
 
@@ -72,7 +78,8 @@ clearer and easier to study.
   selected reading closest to 1.0 m for each profile.
 - Selected profiles are averaged by date into `data/buoy_daily.csv`. The
   resulting table contains 1,978 unique dates, from 2021-02-08 through
-  2026-11-23. Missing dates are preserved rather than filled.
+  2026-11-23. There are 36 gaps in observed dates; missing dates are preserved
+  rather than filled.
 - The NOAA GHCN-Daily download is stored unchanged at
   `data/noaa/USW00024233.csv`. The file covers station USW00024233,
   Seattle-Tacoma Airport.
@@ -80,6 +87,19 @@ clearer and easier to study.
   chlorophyll, water temperature, dissolved oxygen, and joined weather values.
 - `data/model_table.csv` contains complete rows with an exact next-calendar-day
   chlorophyll target. It is not aligned to the next observed buoy row.
+- `data/model_ready_multi_horizon.csv` contains the shared past-only features
+  and exact 1-, 3-, and 5-calendar-day chlorophyll targets. Eligible targets
+  are available for 1,728, 1,696, and 1,684 forecast origins, respectively.
+- `results/phase_2_extension_test_predictions.csv` contains saved held-out
+  predictions used by the historical dashboard replay.
+- `app/app.py` foregrounds the selected Random Forest forecast, observed value,
+  and error. Persistence forecasts and paired held-out model scores are in the
+  “Compare with a simple baseline” expander. Its graph compares Random Forest
+  forecasts with observed values across the held-out dates; points near the
+  diagonal are closer to the measured values. The dashboard does not train a
+  live forecasting model.
+- `results/phase_2_extension_summary_analysis.md` records the full results,
+  dashboard examples, and limitations.
 - The chlorophyll time-series and histogram charts are stored in `results/`.
 
 ### Data quality choices
@@ -87,6 +107,8 @@ clearer and easier to study.
 - Chlorophyll sensor readings are proxies, not laboratory chlorophyll-a samples.
 - Missing calendar dates remain missing. No chlorophyll or water-temperature
   values are imputed.
+- The data audit found two missing raw weather values: rainfall on 2024-04-25
+  and wind on 2023-03-17.
 - NOAA missing values are handled carefully, with forward-fills limited to at
   most one calendar day and audit columns documenting the fills.
 - GHCN-Daily values are converted from tenths during processing. The raw
@@ -118,17 +140,20 @@ clearer and easier to study.
 - `app/app.py` — Streamlit application
 - `results/` — generated charts and measured results
 
-## Planned workflow
+## Workflow status
 
-1. Join and document the daily buoy and NOAA weather data.
-2. Match predictors to exact next-calendar-day chlorophyll targets.
-3. Add and document Sentinel-2 features.
-4. Compare persistence and seasonal-average baselines with Random Forest and
-   XGBoost using chronological train/test splits.
-5. Define a bloom threshold using training data only, then report precision,
-   recall, F1 score, and the confusion matrix.
-6. Add a dashboard that clearly distinguishes model estimates from observed
-   measurements and measured system performance.
+1. Daily buoy and NOAA weather data are joined and documented.
+2. Exact 1-, 3-, and 5-calendar-day targets are prepared and audited.
+3. Persistence, monthly seasonal-average, and Random Forest models are compared
+   on chronological held-out data.
+4. Cutoff-based warning metrics and forecast errors are reported.
+5. The Streamlit dashboard replays saved held-out forecasts and distinguishes
+   predictions from observed target values. Its main view focuses on Random
+   Forest; the persistence comparison is optional.
+
+Satellite features, additional time-based validation, a training-only
+selection process for the warning cutoff, and any live forecast remain future
+work.
 
 ## Setup and running
 
@@ -140,7 +165,9 @@ py -m pip install -r requirements.txt
 
 Open the notebooks in VS Code and select a Python kernel. Run
 `notebooks/01_clean_data.ipynb` to reproduce the cleaning pipeline and regenerate
-the daily tables and charts.
+the daily tables and charts. Then run all cells in
+`notebooks/02_baselines_and_model.ipynb` to regenerate the multi-horizon data,
+held-out predictions, metrics, and charts required by the dashboard.
 
 Run the Streamlit application with:
 

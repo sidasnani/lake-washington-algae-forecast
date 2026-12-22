@@ -1,0 +1,61 @@
+LAKE WASHINGTON 1/3/5-DAY EXTENSION - STEP 1 DATA AUDIT
+Audit date: 2026-12-22
+Status: Passed for preparing multi-horizon targets; no 3-day or 5-day targets
+or models have been created.
+
+SOURCE TABLE: data/clean_daily.csv
+Shape: 1,978 rows x 15 columns
+Date range: 2021-02-08 to 2026-11-23
+Duplicate dates: 0
+Gaps between observed dates: 36
+Missing chlorophyll: 0
+Missing water temperature: 0
+Missing raw rainfall: 1 (2024-04-25)
+Missing raw wind: 1 (2023-03-17)
+Other missing values: 0
+
+Exact columns:
+date, chlorophyll, water_temp, dissolved_oxygen, profile_count, mean_depth_m,
+tmax_c, tmin_c, rain_mm, wind_m_s, rain_trace_reported,
+tmax_c_filled_from_previous_day, tmin_c_filled_from_previous_day,
+rain_mm_filled_from_previous_day, wind_m_s_filled_from_previous_day
+
+REQUIRED FORECAST FEATURES
+All expected source columns are present:
+date, chlorophyll, water_temp, tmax_c, tmin_c, rain_mm, wind_m_s.
+The one raw rainfall gap and one raw wind gap have no corresponding recorded
+fill. Do not silently impute them. Retain chlorophyll from those dates in
+feature history, but do not use a date as a forecast origin when a required
+start-date feature is missing.
+
+EXISTING NEXT-DAY TABLE: data/model_table.csv
+Shape: 1,939 rows x 16 columns
+Date range: 2021-02-08 to 2026-11-22
+Duplicate dates: 0
+Missing values: 0
+Gaps between included dates: 33
+All 1,939 chlorophyll_tomorrow values exactly match the clean_daily
+chlorophyll value on the next calendar date.
+Of the 39 clean_daily dates omitted from model_table, 37 have no exact
+next-calendar-day chlorophyll observation and 2 have such a target but were
+omitted because their raw start-date weather is missing.
+
+EXISTING ONE-DAY FEATURE TABLE: data/model_ready.csv
+Shape: 1,714 rows x 23 columns
+Date range: 2021-02-15 to 2026-11-22
+Duplicate dates: 0
+Gaps between included dates: 29
+Missing values: 0
+
+DATA CHARTS
+results/chlorophyll_timeseries.png exists and was visually reviewed. It shows
+seasonal variation and occasional large spikes.
+results/chlorophyll_histogram.png exists and was visually reviewed. Most
+readings are relatively low, with a long right tail of higher readings.
+
+STEP 1 DECISION
+The observed daily table is suitable as the shared source history. Build
+multi-horizon targets from it by exact calendar-date joins. Keep missing dates
+unfilled; preserve observed chlorophyll for lag calculations even when that
+date cannot be used as a forecast origin because of missing weather.
+No model, dashboard, or 3-/5-day metric was run in this audit.
