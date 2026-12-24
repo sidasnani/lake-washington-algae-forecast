@@ -9,8 +9,7 @@ carefully before it can support warnings.
 ## Goal
 
 Build a research prototype that forecasts Lake Washington chlorophyll levels
-one, three, and five days ahead, and evaluates whether those forecasts add value
-over simple baselines.
+one, three, and five days ahead, then evaluate the workflow on other lakes.
 
 This project is not an official bloom-warning system. It is a research and
 demonstration project with a fully documented data pipeline and transparent
@@ -21,12 +20,16 @@ evaluation.
 The prototype predicts chlorophyll, a sensor-based indicator of algae, one,
 three, and five days ahead. It uses:
 
-- Near-continuous readings from King County monitoring buoys
-- NOAA weather observations
+- Near-continuous Lake Washington buoy readings
+- Shallow-profile Lake Sammamish readings
+- Lake Mendota YSI readings, retained in RFU
+- NOAA weather observations as shared Washington/Sammamish proxy features
 
-The current implementation uses King County buoy measurements, NOAA weather,
-past chlorophyll, and calendar features. Satellite imagery, satellite indices,
-and XGBoost are not part of the current models.
+Models use past chlorophyll and calendar features; Washington and Sammamish
+also use weather fields from the Sea-Tac NOAA station. Mendota weather fields
+were excluded because their units and quality definitions were not verified.
+Satellite imagery, satellite indices, and XGBoost are not part of the current
+models.
 
 ## Evaluation
 
@@ -91,16 +94,40 @@ possible future addition, not part of the current model.
   and exact 1-, 3-, and 5-calendar-day chlorophyll targets. Eligible targets
   are available for 1,728, 1,696, and 1,684 forecast origins, respectively.
 - `results/phase_2_extension_test_predictions.csv` contains saved held-out
-  predictions used by the historical dashboard replay.
-- `app/app.py` foregrounds the selected Random Forest forecast, observed value,
-  and error. Persistence forecasts and paired held-out model scores are in the
-  “Compare with a simple baseline” expander. Its graph compares Random Forest
-  forecasts with observed values across the held-out dates; points near the
-  diagonal are closer to the measured values. The dashboard does not train a
-  live forecasting model.
+  predictions from the original Washington-only evaluation.
+- `data/processed/extension/` contains the cleaned, model-ready, audited,
+  held-out prediction, and metrics files for the multi-lake extension.
+- `app/app.py` provides a historical evaluation replay with lake, experiment,
+  horizon, date, and threshold selectors. It displays the Random Forest
+  forecast and absolute error, a prominent cutoff-based risk indicator, and
+  Random Forest and available seasonal-average scores. Graph colors show
+  observed values relative to the selected cutoff. Risk labels are exploratory
+  project comparisons, not official bloom warnings. The dashboard does not
+  train or serve a live model.
+- `results/multi_lake_extension_overall_analysis.md` summarizes the extension
+  results, transfer experiments, thresholds, plots, and limitations.
 - `results/phase_2_extension_summary_analysis.md` records the full results,
   dashboard examples, and limitations.
 - The chlorophyll time-series and histogram charts are stored in `results/`.
+
+### Washington seasonal-average comparison
+
+These scores use the same held-out dates as the Washington Random Forest
+results above and the fixed 2.36 µg/L project cutoff. Accuracy is calculated
+from the reported confusion counts.
+
+| Horizon | Test origins | Seasonal R² | Seasonal RMSE (µg/L) | Precision | Recall | F1 | Accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 1 day | 343 | 0.463 | 1.078 | 50.7% | 88.6% | 0.645 | 87.5% |
+| 3 days | 335 | 0.449 | 1.101 | 49.3% | 88.1% | 0.633 | 87.2% |
+| 5 days | 330 | 0.421 | 1.128 | 44.6% | 86.8% | 0.589 | 86.1% |
+
+Random Forest reduces RMSE relative to the seasonal average by **0.575 µg/L
+(53.3%)** at 1 day, **0.279 µg/L (25.4%)** at 3 days, and **0.197 µg/L
+(17.5%)** at 5 days. It also has higher R², precision, F1, and accuracy at
+each horizon. Seasonal-average recall ties Random Forest at 1 day and is
+slightly higher at 3 and 5 days; that comes with more false alarms. These
+cutoff-based comparisons are exploratory and are not official bloom warnings.
 
 ### Data quality choices
 
@@ -137,19 +164,30 @@ possible future addition, not part of the current model.
 - `data/model_table.csv` — predictors and exact next-calendar-day chlorophyll
   targets
 - `notebooks/` — cleaning, regression, and classification notebooks
-- `app/app.py` — Streamlit application
-- `results/` — generated charts and measured results
+- `app/app.py` — Streamlit historical evaluation dashboard
+- `scripts/` — cleaning, feature, target, benchmark, transfer, and threshold
+  comparison scripts
+- `data/processed/extension/` — derived multi-lake tables and audits
+- `results/` — generated charts, plots, and analysis reports
 
 ## Workflow status
 
-1. Daily buoy and NOAA weather data are joined and documented.
-2. Exact 1-, 3-, and 5-calendar-day targets are prepared and audited.
-3. Persistence, monthly seasonal-average, and Random Forest models are compared
-   on chronological held-out data.
-4. Cutoff-based warning metrics and forecast errors are reported.
-5. The Streamlit dashboard replays saved held-out forecasts and distinguishes
-   predictions from observed target values. Its main view focuses on Random
-   Forest; the persistence comparison is optional.
+1. Lake-specific cleaning, feature preparation, exact-date targets, and split
+   audits are complete for the extension.
+2. Local persistence, seasonal-average, and Random Forest benchmarks are
+   complete for Washington, Sammamish, and Mendota.
+3. Washington-to-Sammamish zero-shot and pooled transfer experiments are
+   complete. Washington-to-Mendota numeric transfer remains excluded because
+   µg/L and RFU are not directly comparable.
+4. Fixed-cutoff and training-Q85 threshold comparisons are available with
+   per-lake plots and limitations.
+5. The Streamlit application replays saved historical forecasts only; it does
+   not generate current or live predictions.
+
+The data and model results remain a research prototype. There is one
+chronological holdout, no independent Sammamish lab validation, and no
+approved warning threshold. The final temporary-data cleanup gate and any
+dashboard deployment or publication still require review.
 
 Satellite features, additional time-based validation, a training-only
 selection process for the warning cutoff, and any live forecast remain future
@@ -163,11 +201,18 @@ Install the libraries from the project folder:
 py -m pip install -r requirements.txt
 ```
 
-Open the notebooks in VS Code and select a Python kernel. Run
-`notebooks/01_clean_data.ipynb` to reproduce the cleaning pipeline and regenerate
-the daily tables and charts. Then run all cells in
-`notebooks/02_baselines_and_model.ipynb` to regenerate the multi-horizon data,
-held-out predictions, metrics, and charts required by the dashboard.
+The multi-lake extension has already generated the CSV inputs used by the
+dashboard. To reproduce its final evaluation tables after regenerating the
+earlier cleaning and target outputs, run:
+
+```powershell
+py -m scripts.run_extension_benchmarks
+py -m scripts.run_extension_transfer
+py -m scripts.run_extension_threshold_comparison
+```
+
+The raw Sammamish and Mendota source files required to rerun cleaning are not
+included in the repository; obtain them and place them in `data/tem` first.
 
 Run the Streamlit application with:
 

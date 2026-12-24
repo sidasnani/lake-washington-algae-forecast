@@ -1,0 +1,121 @@
+lake,sensor,horizon_days,origin_date,target_date,actual,unit,threshold,threshold_source,experiment,training_lakes,model,forecast,absolute_error
+Sammamish,profile buoy,1,2026-03-28,2026-03-29,6.686666666666667,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,none (Sammamish origin value),persistence,4.593333333333333,2.0933333333333346
+Sammamish,profile buoy,1,2026-04-12,2026-04-13,4.833333333333333,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,none (Sammamish origin value),persistence,6.918333333333333,2.085
+Sammamish,profile buoy,1,2026-05-12,2026-05-13,7.316666666666666,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,none (Sammamish origin value),persistence,5.281666666666666,2.035
+Sammamish,profile buoy,1,2026-05-16,2026-05-17,6.898333333333333,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,none (Sammamish origin value),persistence,4.958333333333333,1.9400000000000004
+Sammamish,profile buoy,1,2026-03-13,2026-03-14,4.28,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,none (Sammamish origin value),persistence,6.169999999999999,1.8899999999999988
+Sammamish,profile buoy,1,2026-05-26,2026-05-27,3.4066666666666667,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,none (Sammamish origin value),persistence,5.246666666666667,1.8400000000000003
+Sammamish,profile buoy,1,2026-05-13,2026-05-14,5.510000000000001,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,none (Sammamish origin value),persistence,7.316666666666666,1.8066666666666658
+Sammamish,profile buoy,1,2026-04-11,2026-04-12,6.918333333333333,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,none (Sammamish origin value),persistence,5.156666666666666,1.7616666666666667
+Sammamish,profile buoy,1,2026-05-22,2026-05-23,5.948333333333333,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,none (Sammamish origin value),persistence,4.233333333333333,1.7149999999999999
+Sammamish,profile buoy,1,2026-03-20,2026-03-21,4.23,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,none (Sammamish origin value),persistence,5.853333333333333,1.6233333333333322
+Sammamish,profile buoy,1,2026-04-12,2026-04-13,4.833333333333333,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,Washington,random_forest_zero_shot,7.68404444444444,2.8507111111111065
+Sammamish,profile buoy,1,2026-05-12,2026-05-13,7.316666666666666,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,Washington,random_forest_zero_shot,4.590938888888884,2.7257277777777826
+Sammamish,profile buoy,1,2026-03-12,2026-03-13,6.169999999999999,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,Washington,random_forest_zero_shot,3.8643611111111142,2.305638888888885
+Sammamish,profile buoy,1,2026-04-11,2026-04-12,6.918333333333333,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,Washington,random_forest_zero_shot,4.613773333333331,2.304560000000002
+Sammamish,profile buoy,1,2026-05-16,2026-05-17,6.898333333333333,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,Washington,random_forest_zero_shot,4.72044888888889,2.1778844444444436
+Sammamish,profile buoy,1,2026-03-16,2026-03-17,7.493333333333333,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,Washington,random_forest_zero_shot,5.364824444444437,2.128508888888896
+Sammamish,profile buoy,1,2026-05-19,2026-05-20,5.463333333333334,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,Washington,random_forest_zero_shot,7.529834444444438,2.066501111111104
+Sammamish,profile buoy,1,2026-05-17,2026-05-18,5.295,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,Washington,random_forest_zero_shot,7.353211111111106,2.058211111111106
+Sammamish,profile buoy,1,2026-05-18,2026-05-19,6.853333333333334,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,Washington,random_forest_zero_shot,4.822678888888883,2.030654444444451
+Sammamish,profile buoy,1,2026-03-28,2026-03-29,6.686666666666667,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,Washington,random_forest_zero_shot,4.788397777777775,1.8982688888888921
+Sammamish,profile buoy,1,2026-03-28,2026-03-29,6.686666666666667,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,none (Sammamish origin value),persistence,4.593333333333333,2.0933333333333346
+Sammamish,profile buoy,1,2026-04-12,2026-04-13,4.833333333333333,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,none (Sammamish origin value),persistence,6.918333333333333,2.085
+Sammamish,profile buoy,1,2026-05-12,2026-05-13,7.316666666666666,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,none (Sammamish origin value),persistence,5.281666666666666,2.035
+Sammamish,profile buoy,1,2026-05-16,2026-05-17,6.898333333333333,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,none (Sammamish origin value),persistence,4.958333333333333,1.9400000000000004
+Sammamish,profile buoy,1,2026-03-13,2026-03-14,4.28,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,none (Sammamish origin value),persistence,6.169999999999999,1.8899999999999988
+Sammamish,profile buoy,1,2026-05-26,2026-05-27,3.4066666666666667,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,none (Sammamish origin value),persistence,5.246666666666667,1.8400000000000003
+Sammamish,profile buoy,1,2026-05-13,2026-05-14,5.510000000000001,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,none (Sammamish origin value),persistence,7.316666666666666,1.8066666666666658
+Sammamish,profile buoy,1,2026-04-11,2026-04-12,6.918333333333333,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,none (Sammamish origin value),persistence,5.156666666666666,1.7616666666666667
+Sammamish,profile buoy,1,2026-05-22,2026-05-23,5.948333333333333,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,none (Sammamish origin value),persistence,4.233333333333333,1.7149999999999999
+Sammamish,profile buoy,1,2026-03-20,2026-03-21,4.23,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,none (Sammamish origin value),persistence,5.853333333333333,1.6233333333333322
+Sammamish,profile buoy,1,2026-05-12,2026-05-13,7.316666666666666,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,Washington;Sammamish,random_forest_pooled,4.448854444444441,2.8678122222222253
+Sammamish,profile buoy,1,2026-03-20,2026-03-21,4.23,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,Washington;Sammamish,random_forest_pooled,6.721709999999996,2.491709999999996
+Sammamish,profile buoy,1,2026-04-11,2026-04-12,6.918333333333333,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,Washington;Sammamish,random_forest_pooled,4.876106666666664,2.042226666666669
+Sammamish,profile buoy,1,2026-05-18,2026-05-19,6.853333333333334,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,Washington;Sammamish,random_forest_pooled,4.871455555555559,1.9818777777777754
+Sammamish,profile buoy,1,2026-04-12,2026-04-13,4.833333333333333,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,Washington;Sammamish,random_forest_pooled,6.762877777777773,1.9295444444444403
+Sammamish,profile buoy,1,2026-03-28,2026-03-29,6.686666666666667,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,Washington;Sammamish,random_forest_pooled,4.887511111111108,1.7991555555555596
+Sammamish,profile buoy,1,2026-05-16,2026-05-17,6.898333333333333,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,Washington;Sammamish,random_forest_pooled,5.113104444444447,1.785228888888886
+Sammamish,profile buoy,1,2026-03-13,2026-03-14,4.28,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,Washington;Sammamish,random_forest_pooled,5.986997777777774,1.706997777777774
+Sammamish,profile buoy,1,2026-05-22,2026-05-23,5.948333333333333,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,Washington;Sammamish,random_forest_pooled,4.357838888888891,1.5904944444444427
+Sammamish,profile buoy,1,2026-05-29,2026-05-30,2.473333333333333,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,Washington;Sammamish,random_forest_pooled,4.00405666666667,1.5307233333333365
+Sammamish,profile buoy,3,2026-04-09,2026-04-12,6.918333333333333,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,none (Sammamish origin value),persistence,2.9133333333333336,4.004999999999999
+Sammamish,profile buoy,3,2026-04-12,2026-04-15,3.146666666666667,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,none (Sammamish origin value),persistence,6.918333333333333,3.771666666666666
+Sammamish,profile buoy,3,2026-03-14,2026-03-17,7.493333333333333,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,none (Sammamish origin value),persistence,4.28,3.213333333333333
+Sammamish,profile buoy,3,2026-03-19,2026-03-22,3.986666666666667,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,none (Sammamish origin value),persistence,6.726666666666667,2.7399999999999998
+Sammamish,profile buoy,3,2026-05-19,2026-05-22,4.233333333333333,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,none (Sammamish origin value),persistence,6.853333333333334,2.620000000000001
+Sammamish,profile buoy,3,2026-03-26,2026-03-29,6.686666666666667,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,none (Sammamish origin value),persistence,4.076666666666667,2.6100000000000003
+Sammamish,profile buoy,3,2026-03-27,2026-03-30,6.766666666666667,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,none (Sammamish origin value),persistence,4.25,2.5166666666666666
+Sammamish,profile buoy,3,2026-03-02,2026-03-05,5.32,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,none (Sammamish origin value),persistence,2.8166666666666664,2.503333333333334
+Sammamish,profile buoy,3,2026-03-18,2026-03-21,4.23,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,none (Sammamish origin value),persistence,6.653333333333333,2.423333333333333
+Sammamish,profile buoy,3,2026-04-02,2026-04-05,4.273333333333333,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,none (Sammamish origin value),persistence,6.661666666666666,2.3883333333333328
+Sammamish,profile buoy,3,2026-04-12,2026-04-15,3.146666666666667,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,Washington,random_forest_zero_shot,6.910823333333322,3.7641566666666555
+Sammamish,profile buoy,3,2026-04-09,2026-04-12,6.918333333333333,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,Washington,random_forest_zero_shot,3.6188988888888867,3.2994344444444463
+Sammamish,profile buoy,3,2026-05-10,2026-05-13,7.316666666666666,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,Washington,random_forest_zero_shot,4.607849999999996,2.708816666666671
+Sammamish,profile buoy,3,2026-03-14,2026-03-17,7.493333333333333,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,Washington,random_forest_zero_shot,4.824394444444446,2.6689388888888868
+Sammamish,profile buoy,3,2026-03-10,2026-03-13,6.169999999999999,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,Washington,random_forest_zero_shot,3.7098444444444483,2.4601555555555508
+Sammamish,profile buoy,3,2026-05-14,2026-05-17,6.898333333333333,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,Washington,random_forest_zero_shot,4.46041888888889,2.437914444444443
+Sammamish,profile buoy,3,2026-05-16,2026-05-19,6.853333333333334,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,Washington,random_forest_zero_shot,4.486437777777773,2.366895555555561
+Sammamish,profile buoy,3,2026-04-16,2026-04-19,1.6816666666666666,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,Washington,random_forest_zero_shot,3.951346111111109,2.269679444444442
+Sammamish,profile buoy,3,2026-05-28,2026-05-31,2.09,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,Washington,random_forest_zero_shot,4.255044444444438,2.1650444444444386
+Sammamish,profile buoy,3,2026-05-08,2026-05-11,5.458333333333333,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,Washington,random_forest_zero_shot,3.332947777777774,2.125385555555559
+Sammamish,profile buoy,3,2026-04-09,2026-04-12,6.918333333333333,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,none (Sammamish origin value),persistence,2.9133333333333336,4.004999999999999
+Sammamish,profile buoy,3,2026-04-12,2026-04-15,3.146666666666667,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,none (Sammamish origin value),persistence,6.918333333333333,3.771666666666666
+Sammamish,profile buoy,3,2026-03-14,2026-03-17,7.493333333333333,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,none (Sammamish origin value),persistence,4.28,3.213333333333333
+Sammamish,profile buoy,3,2026-03-19,2026-03-22,3.986666666666667,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,none (Sammamish origin value),persistence,6.726666666666667,2.7399999999999998
+Sammamish,profile buoy,3,2026-05-19,2026-05-22,4.233333333333333,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,none (Sammamish origin value),persistence,6.853333333333334,2.620000000000001
+Sammamish,profile buoy,3,2026-03-26,2026-03-29,6.686666666666667,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,none (Sammamish origin value),persistence,4.076666666666667,2.6100000000000003
+Sammamish,profile buoy,3,2026-03-27,2026-03-30,6.766666666666667,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,none (Sammamish origin value),persistence,4.25,2.5166666666666666
+Sammamish,profile buoy,3,2026-03-02,2026-03-05,5.32,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,none (Sammamish origin value),persistence,2.8166666666666664,2.503333333333334
+Sammamish,profile buoy,3,2026-03-18,2026-03-21,4.23,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,none (Sammamish origin value),persistence,6.653333333333333,2.423333333333333
+Sammamish,profile buoy,3,2026-04-02,2026-04-05,4.273333333333333,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,none (Sammamish origin value),persistence,6.661666666666666,2.3883333333333328
+Sammamish,profile buoy,3,2026-04-12,2026-04-15,3.146666666666667,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,Washington;Sammamish,random_forest_pooled,6.951356666666658,3.8046899999999915
+Sammamish,profile buoy,3,2026-04-09,2026-04-12,6.918333333333333,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,Washington;Sammamish,random_forest_pooled,3.237157777777773,3.68117555555556
+Sammamish,profile buoy,3,2026-05-16,2026-05-19,6.853333333333334,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,Washington;Sammamish,random_forest_pooled,3.7568977777777786,3.096435555555556
+Sammamish,profile buoy,3,2026-03-14,2026-03-17,7.493333333333333,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,Washington;Sammamish,random_forest_pooled,4.489473333333331,3.003860000000002
+Sammamish,profile buoy,3,2026-05-14,2026-05-17,6.898333333333333,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,Washington;Sammamish,random_forest_pooled,4.092540000000004,2.8057933333333294
+Sammamish,profile buoy,3,2026-05-10,2026-05-13,7.316666666666666,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,Washington;Sammamish,random_forest_pooled,4.6210111111111125,2.695655555555554
+Sammamish,profile buoy,3,2026-05-29,2026-06-01,1.6683333333333332,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,Washington;Sammamish,random_forest_pooled,3.961966666666664,2.2936333333333305
+Sammamish,profile buoy,3,2026-04-06,2026-04-09,2.9133333333333336,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,Washington;Sammamish,random_forest_pooled,5.129416666666659,2.216083333333325
+Sammamish,profile buoy,3,2026-04-17,2026-04-20,1.4533333333333334,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,Washington;Sammamish,random_forest_pooled,3.5533200000000087,2.099986666666675
+Sammamish,profile buoy,3,2026-05-15,2026-05-18,5.295,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,Washington;Sammamish,random_forest_pooled,3.2185222222222234,2.0764777777777765
+Sammamish,profile buoy,5,2026-04-12,2026-04-17,2.4716666666666667,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,none (Sammamish origin value),persistence,6.918333333333333,4.446666666666666
+Sammamish,profile buoy,5,2026-05-08,2026-05-13,7.316666666666666,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,none (Sammamish origin value),persistence,3.2716666666666665,4.045
+Sammamish,profile buoy,5,2026-03-17,2026-03-22,3.986666666666667,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,none (Sammamish origin value),persistence,7.493333333333333,3.5066666666666664
+Sammamish,profile buoy,5,2026-05-26,2026-05-31,2.09,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,none (Sammamish origin value),persistence,5.246666666666667,3.156666666666667
+Sammamish,profile buoy,5,2026-04-13,2026-04-18,1.9766666666666666,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,none (Sammamish origin value),persistence,4.833333333333333,2.8566666666666665
+Sammamish,profile buoy,5,2026-05-05,2026-05-10,4.966666666666666,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,none (Sammamish origin value),persistence,2.2933333333333334,2.6733333333333325
+Sammamish,profile buoy,5,2026-05-17,2026-05-22,4.233333333333333,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,none (Sammamish origin value),persistence,6.898333333333333,2.665
+Sammamish,profile buoy,5,2026-04-14,2026-04-19,1.6816666666666666,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,none (Sammamish origin value),persistence,4.251666666666666,2.5699999999999994
+Sammamish,profile buoy,5,2026-05-02,2026-05-07,3.9716666666666662,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,none (Sammamish origin value),persistence,1.5233333333333334,2.448333333333333
+Sammamish,profile buoy,5,2026-03-14,2026-03-19,6.726666666666667,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,none (Sammamish origin value),persistence,4.28,2.4466666666666663
+Sammamish,profile buoy,5,2026-05-08,2026-05-13,7.316666666666666,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,Washington,random_forest_zero_shot,2.921513888888882,4.395152777777785
+Sammamish,profile buoy,5,2026-03-12,2026-03-17,7.493333333333333,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,Washington,random_forest_zero_shot,3.498587777777781,3.994745555555552
+Sammamish,profile buoy,5,2026-04-12,2026-04-17,2.4716666666666667,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,Washington,random_forest_zero_shot,6.070573333333321,3.5989066666666547
+Sammamish,profile buoy,5,2026-03-08,2026-03-13,6.169999999999999,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,Washington,random_forest_zero_shot,2.81903888888889,3.350961111111109
+Sammamish,profile buoy,5,2026-03-11,2026-03-16,6.37,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,Washington,random_forest_zero_shot,3.0920066666666717,3.2779933333333284
+Sammamish,profile buoy,5,2026-04-23,2026-04-28,2.106666666666667,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,Washington,random_forest_zero_shot,4.971875000000002,2.8652083333333347
+Sammamish,profile buoy,5,2026-04-13,2026-04-18,1.9766666666666666,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,Washington,random_forest_zero_shot,4.575731111111108,2.5990644444444415
+Sammamish,profile buoy,5,2026-05-06,2026-05-11,5.458333333333333,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,Washington,random_forest_zero_shot,2.8671833333333288,2.5911500000000043
+Sammamish,profile buoy,5,2026-03-07,2026-03-12,5.213333333333334,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,Washington,random_forest_zero_shot,2.6281722222222252,2.5851611111111086
+Sammamish,profile buoy,5,2026-04-16,2026-04-21,1.1816666666666666,ug/L,2.36,fixed_project_cutoff,washington_to_sammamish,Washington,random_forest_zero_shot,3.7593666666666663,2.5776999999999997
+Sammamish,profile buoy,5,2026-04-12,2026-04-17,2.4716666666666667,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,none (Sammamish origin value),persistence,6.918333333333333,4.446666666666666
+Sammamish,profile buoy,5,2026-05-08,2026-05-13,7.316666666666666,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,none (Sammamish origin value),persistence,3.2716666666666665,4.045
+Sammamish,profile buoy,5,2026-03-17,2026-03-22,3.986666666666667,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,none (Sammamish origin value),persistence,7.493333333333333,3.5066666666666664
+Sammamish,profile buoy,5,2026-05-26,2026-05-31,2.09,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,none (Sammamish origin value),persistence,5.246666666666667,3.156666666666667
+Sammamish,profile buoy,5,2026-04-13,2026-04-18,1.9766666666666666,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,none (Sammamish origin value),persistence,4.833333333333333,2.8566666666666665
+Sammamish,profile buoy,5,2026-05-05,2026-05-10,4.966666666666666,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,none (Sammamish origin value),persistence,2.2933333333333334,2.6733333333333325
+Sammamish,profile buoy,5,2026-05-17,2026-05-22,4.233333333333333,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,none (Sammamish origin value),persistence,6.898333333333333,2.665
+Sammamish,profile buoy,5,2026-04-14,2026-04-19,1.6816666666666666,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,none (Sammamish origin value),persistence,4.251666666666666,2.5699999999999994
+Sammamish,profile buoy,5,2026-05-02,2026-05-07,3.9716666666666662,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,none (Sammamish origin value),persistence,1.5233333333333334,2.448333333333333
+Sammamish,profile buoy,5,2026-03-14,2026-03-19,6.726666666666667,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,none (Sammamish origin value),persistence,4.28,2.4466666666666663
+Sammamish,profile buoy,5,2026-03-18,2026-03-23,4.426666666666667,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,Washington;Sammamish,random_forest_pooled,9.226561111111106,4.79989444444444
+Sammamish,profile buoy,5,2026-04-12,2026-04-17,2.4716666666666667,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,Washington;Sammamish,random_forest_pooled,6.83899444444444,4.367327777777773
+Sammamish,profile buoy,5,2026-05-08,2026-05-13,7.316666666666666,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,Washington;Sammamish,random_forest_pooled,3.578919365079363,3.7377473015873033
+Sammamish,profile buoy,5,2026-05-14,2026-05-19,6.853333333333334,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,Washington;Sammamish,random_forest_pooled,3.449111111111112,3.4042222222222223
+Sammamish,profile buoy,5,2026-02-05,2026-02-10,2.19,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,Washington;Sammamish,random_forest_pooled,5.253538888888889,3.0635388888888895
+Sammamish,profile buoy,5,2026-03-12,2026-03-17,7.493333333333333,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,Washington;Sammamish,random_forest_pooled,4.482504444444448,3.0108288888888852
+Sammamish,profile buoy,5,2026-03-17,2026-03-22,3.986666666666667,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,Washington;Sammamish,random_forest_pooled,6.956782222222226,2.970115555555559
+Sammamish,profile buoy,5,2026-04-13,2026-04-18,1.9766666666666666,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,Washington;Sammamish,random_forest_pooled,4.783844444444443,2.8071777777777767
+Sammamish,profile buoy,5,2026-02-06,2026-02-11,2.6233333333333335,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,Washington;Sammamish,random_forest_pooled,5.341883333333336,2.7185500000000027
+Sammamish,profile buoy,5,2026-04-07,2026-04-12,6.918333333333333,ug/L,2.36,fixed_project_cutoff,washington_plus_sammamish,Washington;Sammamish,random_forest_pooled,4.2288450000000015,2.6894883333333315

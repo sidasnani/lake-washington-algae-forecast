@@ -1,0 +1,271 @@
+lake,sensor,horizon_days,origin_date,target_date,actual,unit,threshold,threshold_source,model,forecast,absolute_error
+Washington,buoy,1,2026-04-09,2026-04-10,10.768333333333333,ug/L,2.36,fixed_project_cutoff,persistence,6.468333333333334,4.299999999999999
+Washington,buoy,1,2026-03-31,2026-04-01,6.106,ug/L,2.36,fixed_project_cutoff,persistence,2.0933333333333333,4.012666666666666
+Washington,buoy,1,2026-04-12,2026-04-13,7.503333333333333,ug/L,2.36,fixed_project_cutoff,persistence,11.266666666666667,3.7633333333333345
+Washington,buoy,1,2026-03-24,2026-03-25,2.23,ug/L,2.36,fixed_project_cutoff,persistence,4.239999999999999,2.0099999999999993
+Washington,buoy,1,2026-04-13,2026-04-14,5.993333333333333,ug/L,2.36,fixed_project_cutoff,persistence,7.503333333333333,1.5099999999999998
+Washington,buoy,1,2026-04-01,2026-04-02,4.641666666666667,ug/L,2.36,fixed_project_cutoff,persistence,6.106,1.4643333333333333
+Washington,buoy,1,2026-04-15,2026-04-16,3.6133333333333333,ug/L,2.36,fixed_project_cutoff,persistence,5.066666666666667,1.453333333333334
+Washington,buoy,1,2026-05-15,2026-05-16,1.8566666666666667,ug/L,2.36,fixed_project_cutoff,persistence,3.07,1.2133333333333332
+Washington,buoy,1,2026-03-27,2026-03-28,3.6666666666666665,ug/L,2.36,fixed_project_cutoff,persistence,2.48,1.1866666666666665
+Washington,buoy,1,2026-05-12,2026-05-13,2.431666666666666,ug/L,2.36,fixed_project_cutoff,persistence,1.305,1.1266666666666663
+Washington,buoy,1,2026-04-10,2026-04-11,11.658333333333331,ug/L,2.36,fixed_project_cutoff,seasonal_average,4.6990514541387025,6.959281879194629
+Washington,buoy,1,2026-04-11,2026-04-12,11.266666666666667,ug/L,2.36,fixed_project_cutoff,seasonal_average,4.6990514541387025,6.567615212527965
+Washington,buoy,1,2026-04-09,2026-04-10,10.768333333333333,ug/L,2.36,fixed_project_cutoff,seasonal_average,4.6990514541387025,6.06928187919463
+Washington,buoy,1,2026-04-12,2026-04-13,7.503333333333333,ug/L,2.36,fixed_project_cutoff,seasonal_average,4.6990514541387025,2.8042818791946305
+Washington,buoy,1,2026-03-31,2026-04-01,6.106,ug/L,2.36,fixed_project_cutoff,seasonal_average,3.548910173160173,2.5570898268398268
+Washington,buoy,1,2026-05-27,2026-05-28,0.7999999999999999,ug/L,2.36,fixed_project_cutoff,seasonal_average,3.256384057971015,2.456384057971015
+Washington,buoy,1,2026-05-17,2026-05-18,0.8300000000000001,ug/L,2.36,fixed_project_cutoff,seasonal_average,3.256384057971015,2.4263840579710148
+Washington,buoy,1,2026-05-26,2026-05-27,0.9349999999999999,ug/L,2.36,fixed_project_cutoff,seasonal_average,3.256384057971015,2.3213840579710148
+Washington,buoy,1,2026-03-10,2026-03-11,1.2433333333333334,ug/L,2.36,fixed_project_cutoff,seasonal_average,3.548910173160173,2.3055768398268395
+Washington,buoy,1,2026-05-24,2026-05-25,0.9666666666666668,ug/L,2.36,fixed_project_cutoff,seasonal_average,3.256384057971015,2.289717391304348
+Washington,buoy,1,2026-04-09,2026-04-10,10.768333333333333,ug/L,2.36,fixed_project_cutoff,random_forest,6.539374444444442,4.228958888888891
+Washington,buoy,1,2026-03-31,2026-04-01,6.106,ug/L,2.36,fixed_project_cutoff,random_forest,2.5690866666666636,3.5369133333333362
+Washington,buoy,1,2026-03-24,2026-03-25,2.23,ug/L,2.36,fixed_project_cutoff,random_forest,4.460531111111105,2.230531111111105
+Washington,buoy,1,2026-04-11,2026-04-12,11.266666666666667,ug/L,2.36,fixed_project_cutoff,random_forest,9.317216666666685,1.9494499999999828
+Washington,buoy,1,2026-04-10,2026-04-11,11.658333333333331,ug/L,2.36,fixed_project_cutoff,random_forest,9.806300000000007,1.852033333333324
+Washington,buoy,1,2026-05-07,2026-05-08,2.0816666666666666,ug/L,2.36,fixed_project_cutoff,random_forest,3.6565499999999966,1.57488333333333
+Washington,buoy,1,2026-04-13,2026-04-14,5.993333333333333,ug/L,2.36,fixed_project_cutoff,random_forest,7.434067777777779,1.4407344444444456
+Washington,buoy,1,2026-04-12,2026-04-13,7.503333333333333,ug/L,2.36,fixed_project_cutoff,random_forest,8.847966666666691,1.3446333333333582
+Washington,buoy,1,2026-04-03,2026-04-04,6.563333333333333,ug/L,2.36,fixed_project_cutoff,random_forest,5.224968888888883,1.3383644444444496
+Washington,buoy,1,2026-03-30,2026-03-31,2.0933333333333333,ug/L,2.36,fixed_project_cutoff,random_forest,3.373628888888886,1.2802955555555529
+Washington,buoy,3,2026-04-12,2026-04-15,5.066666666666667,ug/L,2.36,fixed_project_cutoff,persistence,11.266666666666667,6.2
+Washington,buoy,3,2026-04-11,2026-04-14,5.993333333333333,ug/L,2.36,fixed_project_cutoff,persistence,11.658333333333331,5.664999999999998
+Washington,buoy,3,2026-04-09,2026-04-12,11.266666666666667,ug/L,2.36,fixed_project_cutoff,persistence,6.468333333333334,4.798333333333334
+Washington,buoy,3,2026-04-08,2026-04-11,11.658333333333331,ug/L,2.36,fixed_project_cutoff,persistence,6.881666666666667,4.776666666666665
+Washington,buoy,3,2026-04-07,2026-04-10,10.768333333333333,ug/L,2.36,fixed_project_cutoff,persistence,6.566666666666667,4.201666666666665
+Washington,buoy,3,2026-04-13,2026-04-16,3.6133333333333333,ug/L,2.36,fixed_project_cutoff,persistence,7.503333333333333,3.8899999999999997
+Washington,buoy,3,2026-03-31,2026-04-03,5.493333333333333,ug/L,2.36,fixed_project_cutoff,persistence,2.0933333333333333,3.4
+Washington,buoy,3,2026-04-10,2026-04-13,7.503333333333333,ug/L,2.36,fixed_project_cutoff,persistence,10.768333333333333,3.2649999999999997
+Washington,buoy,3,2026-03-21,2026-03-24,4.239999999999999,ug/L,2.36,fixed_project_cutoff,persistence,1.7533333333333332,2.4866666666666664
+Washington,buoy,3,2026-04-14,2026-04-17,3.611666666666667,ug/L,2.36,fixed_project_cutoff,persistence,5.993333333333333,2.3816666666666664
+Washington,buoy,3,2026-04-08,2026-04-11,11.658333333333331,ug/L,2.36,fixed_project_cutoff,seasonal_average,4.6296532438478755,7.028680089485456
+Washington,buoy,3,2026-04-09,2026-04-12,11.266666666666667,ug/L,2.36,fixed_project_cutoff,seasonal_average,4.6296532438478755,6.637013422818792
+Washington,buoy,3,2026-04-07,2026-04-10,10.768333333333333,ug/L,2.36,fixed_project_cutoff,seasonal_average,4.6296532438478755,6.138680089485457
+Washington,buoy,3,2026-04-10,2026-04-13,7.503333333333333,ug/L,2.36,fixed_project_cutoff,seasonal_average,4.6296532438478755,2.8736800894854575
+Washington,buoy,3,2026-03-08,2026-03-11,1.2433333333333334,ug/L,2.36,fixed_project_cutoff,seasonal_average,3.825546536796537,2.582213203463204
+Washington,buoy,3,2026-03-09,2026-03-12,1.3299999999999998,ug/L,2.36,fixed_project_cutoff,seasonal_average,3.825546536796537,2.495546536796537
+Washington,buoy,3,2026-03-07,2026-03-10,1.4933333333333334,ug/L,2.36,fixed_project_cutoff,seasonal_average,3.825546536796537,2.332213203463204
+Washington,buoy,3,2026-03-29,2026-04-01,6.106,ug/L,2.36,fixed_project_cutoff,seasonal_average,3.825546536796537,2.2804534632034628
+Washington,buoy,3,2026-04-05,2026-04-08,6.881666666666667,ug/L,2.36,fixed_project_cutoff,seasonal_average,4.6296532438478755,2.2520134228187914
+Washington,buoy,3,2026-05-25,2026-05-28,0.7999999999999999,ug/L,2.36,fixed_project_cutoff,seasonal_average,3.0147782874617737,2.214778287461774
+Washington,buoy,3,2026-04-09,2026-04-12,11.266666666666667,ug/L,2.36,fixed_project_cutoff,random_forest,5.669131111111106,5.597535555555561
+Washington,buoy,3,2026-04-08,2026-04-11,11.658333333333331,ug/L,2.36,fixed_project_cutoff,random_forest,6.313816666666659,5.344516666666673
+Washington,buoy,3,2026-04-07,2026-04-10,10.768333333333333,ug/L,2.36,fixed_project_cutoff,random_forest,6.078099999999993,4.69023333333334
+Washington,buoy,3,2026-03-23,2026-03-26,1.9266666666666667,ug/L,2.36,fixed_project_cutoff,random_forest,5.342697777777778,3.4160311111111117
+Washington,buoy,3,2026-04-12,2026-04-15,5.066666666666667,ug/L,2.36,fixed_project_cutoff,random_forest,8.303277777777788,3.236611111111121
+Washington,buoy,3,2026-03-28,2026-03-31,2.0933333333333333,ug/L,2.36,fixed_project_cutoff,random_forest,5.1506472222222195,3.057313888888886
+Washington,buoy,3,2026-04-13,2026-04-16,3.6133333333333333,ug/L,2.36,fixed_project_cutoff,random_forest,6.453495555555562,2.8401622222222285
+Washington,buoy,3,2026-03-24,2026-03-27,2.48,ug/L,2.36,fixed_project_cutoff,random_forest,5.27203666666666,2.7920366666666596
+Washington,buoy,3,2026-03-31,2026-04-03,5.493333333333333,ug/L,2.36,fixed_project_cutoff,random_forest,3.083108333333335,2.4102249999999983
+Washington,buoy,3,2026-03-27,2026-03-30,2.8800000000000003,ug/L,2.36,fixed_project_cutoff,random_forest,5.0444811111111125,2.164481111111112
+Washington,buoy,5,2026-04-11,2026-04-16,3.6133333333333333,ug/L,2.36,fixed_project_cutoff,persistence,11.658333333333331,8.044999999999998
+Washington,buoy,5,2026-04-12,2026-04-17,3.611666666666667,ug/L,2.36,fixed_project_cutoff,persistence,11.266666666666667,7.655000000000001
+Washington,buoy,5,2026-04-10,2026-04-15,5.066666666666667,ug/L,2.36,fixed_project_cutoff,persistence,10.768333333333333,5.701666666666665
+Washington,buoy,5,2026-04-06,2026-04-11,11.658333333333331,ug/L,2.36,fixed_project_cutoff,persistence,6.574999999999999,5.083333333333332
+Washington,buoy,5,2026-04-07,2026-04-12,11.266666666666667,ug/L,2.36,fixed_project_cutoff,persistence,6.566666666666667,4.7
+Washington,buoy,5,2026-04-05,2026-04-10,10.768333333333333,ug/L,2.36,fixed_project_cutoff,persistence,6.406666666666667,4.3616666666666655
+Washington,buoy,5,2026-03-31,2026-04-05,6.406666666666667,ug/L,2.36,fixed_project_cutoff,persistence,2.0933333333333333,4.313333333333334
+Washington,buoy,5,2026-03-30,2026-04-04,6.563333333333333,ug/L,2.36,fixed_project_cutoff,persistence,2.8800000000000003,3.6833333333333322
+Washington,buoy,5,2026-03-27,2026-04-01,6.106,ug/L,2.36,fixed_project_cutoff,persistence,2.48,3.626
+Washington,buoy,5,2026-04-13,2026-04-18,3.9866666666666664,ug/L,2.36,fixed_project_cutoff,persistence,7.503333333333333,3.5166666666666666
+Washington,buoy,5,2026-04-06,2026-04-11,11.658333333333331,ug/L,2.36,fixed_project_cutoff,seasonal_average,4.595167785234899,7.063165548098432
+Washington,buoy,5,2026-04-07,2026-04-12,11.266666666666667,ug/L,2.36,fixed_project_cutoff,seasonal_average,4.595167785234899,6.671498881431768
+Washington,buoy,5,2026-04-05,2026-04-10,10.768333333333333,ug/L,2.36,fixed_project_cutoff,seasonal_average,4.595167785234899,6.173165548098433
+Washington,buoy,5,2026-04-24,2026-04-29,1.3766666666666667,ug/L,2.36,fixed_project_cutoff,seasonal_average,4.595167785234899,3.2185011185682324
+Washington,buoy,5,2026-04-08,2026-04-13,7.503333333333333,ug/L,2.36,fixed_project_cutoff,seasonal_average,4.595167785234899,2.9081655480984336
+Washington,buoy,5,2026-03-06,2026-03-11,1.2433333333333334,ug/L,2.36,fixed_project_cutoff,seasonal_average,4.077959956709957,2.834626623376624
+Washington,buoy,5,2026-03-07,2026-03-12,1.3299999999999998,ug/L,2.36,fixed_project_cutoff,seasonal_average,4.077959956709957,2.7479599567099573
+Washington,buoy,5,2026-03-05,2026-03-10,1.4933333333333334,ug/L,2.36,fixed_project_cutoff,seasonal_average,4.077959956709957,2.584626623376624
+Washington,buoy,5,2026-03-30,2026-04-04,6.563333333333333,ug/L,2.36,fixed_project_cutoff,seasonal_average,4.077959956709957,2.485373376623375
+Washington,buoy,5,2026-03-08,2026-03-13,1.6633333333333333,ug/L,2.36,fixed_project_cutoff,seasonal_average,4.077959956709957,2.4146266233766243
+Washington,buoy,5,2026-04-07,2026-04-12,11.266666666666667,ug/L,2.36,fixed_project_cutoff,random_forest,4.335828888888885,6.930837777777782
+Washington,buoy,5,2026-04-06,2026-04-11,11.658333333333331,ug/L,2.36,fixed_project_cutoff,random_forest,5.463305555555547,6.195027777777784
+Washington,buoy,5,2026-04-05,2026-04-10,10.768333333333333,ug/L,2.36,fixed_project_cutoff,random_forest,4.978085555555555,5.790247777777777
+Washington,buoy,5,2026-03-31,2026-04-05,6.406666666666667,ug/L,2.36,fixed_project_cutoff,random_forest,2.997064444444442,3.409602222222225
+Washington,buoy,5,2026-04-11,2026-04-16,3.6133333333333333,ug/L,2.36,fixed_project_cutoff,random_forest,6.937883333333333,3.3245499999999995
+Washington,buoy,5,2026-04-12,2026-04-17,3.611666666666667,ug/L,2.36,fixed_project_cutoff,random_forest,6.9022688888888934,3.2906022222222266
+Washington,buoy,5,2026-03-23,2026-03-28,3.6666666666666665,ug/L,2.36,fixed_project_cutoff,random_forest,6.687250555555569,3.0205838888889027
+Washington,buoy,5,2026-04-10,2026-04-15,5.066666666666667,ug/L,2.36,fixed_project_cutoff,random_forest,7.745700000000009,2.679033333333342
+Washington,buoy,5,2026-03-22,2026-03-27,2.48,ug/L,2.36,fixed_project_cutoff,random_forest,5.06576944444444,2.58576944444444
+Washington,buoy,5,2026-03-28,2026-04-02,4.641666666666667,ug/L,2.36,fixed_project_cutoff,random_forest,6.726396111111117,2.0847294444444504
+Sammamish,profile buoy,1,2026-03-28,2026-03-29,6.686666666666667,ug/L,2.36,fixed_project_cutoff,persistence,4.593333333333333,2.0933333333333346
+Sammamish,profile buoy,1,2026-04-12,2026-04-13,4.833333333333333,ug/L,2.36,fixed_project_cutoff,persistence,6.918333333333333,2.085
+Sammamish,profile buoy,1,2026-05-12,2026-05-13,7.316666666666666,ug/L,2.36,fixed_project_cutoff,persistence,5.281666666666666,2.035
+Sammamish,profile buoy,1,2026-05-16,2026-05-17,6.898333333333333,ug/L,2.36,fixed_project_cutoff,persistence,4.958333333333333,1.9400000000000004
+Sammamish,profile buoy,1,2026-03-13,2026-03-14,4.28,ug/L,2.36,fixed_project_cutoff,persistence,6.169999999999999,1.8899999999999988
+Sammamish,profile buoy,1,2026-05-26,2026-05-27,3.4066666666666667,ug/L,2.36,fixed_project_cutoff,persistence,5.246666666666667,1.8400000000000003
+Sammamish,profile buoy,1,2026-05-13,2026-05-14,5.510000000000001,ug/L,2.36,fixed_project_cutoff,persistence,7.316666666666666,1.8066666666666658
+Sammamish,profile buoy,1,2026-04-11,2026-04-12,6.918333333333333,ug/L,2.36,fixed_project_cutoff,persistence,5.156666666666666,1.7616666666666667
+Sammamish,profile buoy,1,2026-05-22,2026-05-23,5.948333333333333,ug/L,2.36,fixed_project_cutoff,persistence,4.233333333333333,1.7149999999999999
+Sammamish,profile buoy,1,2026-03-20,2026-03-21,4.23,ug/L,2.36,fixed_project_cutoff,persistence,5.853333333333333,1.6233333333333322
+Sammamish,profile buoy,1,2026-05-12,2026-05-13,7.316666666666666,ug/L,2.36,fixed_project_cutoff,seasonal_average,1.9447793103448276,5.371887356321839
+Sammamish,profile buoy,1,2026-05-16,2026-05-17,6.898333333333333,ug/L,2.36,fixed_project_cutoff,seasonal_average,1.9447793103448276,4.953554022988506
+Sammamish,profile buoy,1,2026-05-18,2026-05-19,6.853333333333334,ug/L,2.36,fixed_project_cutoff,seasonal_average,1.9447793103448276,4.908554022988507
+Sammamish,profile buoy,1,2026-05-22,2026-05-23,5.948333333333333,ug/L,2.36,fixed_project_cutoff,seasonal_average,1.9447793103448276,4.003554022988506
+Sammamish,profile buoy,1,2026-05-13,2026-05-14,5.510000000000001,ug/L,2.36,fixed_project_cutoff,seasonal_average,1.9447793103448276,3.565220689655173
+Sammamish,profile buoy,1,2026-05-19,2026-05-20,5.463333333333334,ug/L,2.36,fixed_project_cutoff,seasonal_average,1.9447793103448276,3.518554022988506
+Sammamish,profile buoy,1,2026-05-10,2026-05-11,5.458333333333333,ug/L,2.36,fixed_project_cutoff,seasonal_average,1.9447793103448276,3.5135540229885054
+Sammamish,profile buoy,1,2026-05-17,2026-05-18,5.295,ug/L,2.36,fixed_project_cutoff,seasonal_average,1.9447793103448276,3.3502206896551723
+Sammamish,profile buoy,1,2026-05-11,2026-05-12,5.281666666666666,ug/L,2.36,fixed_project_cutoff,seasonal_average,1.9447793103448276,3.3368873563218386
+Sammamish,profile buoy,1,2026-05-25,2026-05-26,5.246666666666667,ug/L,2.36,fixed_project_cutoff,seasonal_average,1.9447793103448276,3.3018873563218394
+Sammamish,profile buoy,1,2026-05-12,2026-05-13,7.316666666666666,ug/L,2.36,fixed_project_cutoff,random_forest,4.4886088888888915,2.828057777777775
+Sammamish,profile buoy,1,2026-03-20,2026-03-21,4.23,ug/L,2.36,fixed_project_cutoff,random_forest,6.673847777777783,2.4438477777777825
+Sammamish,profile buoy,1,2026-04-12,2026-04-13,4.833333333333333,ug/L,2.36,fixed_project_cutoff,random_forest,7.126966666666663,2.2936333333333296
+Sammamish,profile buoy,1,2026-03-13,2026-03-14,4.28,ug/L,2.36,fixed_project_cutoff,random_forest,6.353156666666671,2.0731566666666703
+Sammamish,profile buoy,1,2026-05-18,2026-05-19,6.853333333333334,ug/L,2.36,fixed_project_cutoff,random_forest,4.836966666666675,2.0163666666666593
+Sammamish,profile buoy,1,2026-05-16,2026-05-17,6.898333333333333,ug/L,2.36,fixed_project_cutoff,random_forest,4.937431111111114,1.9609022222222192
+Sammamish,profile buoy,1,2026-03-28,2026-03-29,6.686666666666667,ug/L,2.36,fixed_project_cutoff,random_forest,4.761383333333328,1.925283333333339
+Sammamish,profile buoy,1,2026-04-11,2026-04-12,6.918333333333333,ug/L,2.36,fixed_project_cutoff,random_forest,5.019522222222219,1.8988111111111143
+Sammamish,profile buoy,1,2026-03-06,2026-03-07,3.6733333333333333,ug/L,2.36,fixed_project_cutoff,random_forest,5.312858888888888,1.6395255555555548
+Sammamish,profile buoy,1,2026-05-07,2026-05-08,3.2716666666666665,ug/L,2.36,fixed_project_cutoff,random_forest,4.886722222222227,1.6150555555555606
+Sammamish,profile buoy,3,2026-04-09,2026-04-12,6.918333333333333,ug/L,2.36,fixed_project_cutoff,persistence,2.9133333333333336,4.004999999999999
+Sammamish,profile buoy,3,2026-04-12,2026-04-15,3.146666666666667,ug/L,2.36,fixed_project_cutoff,persistence,6.918333333333333,3.771666666666666
+Sammamish,profile buoy,3,2026-03-14,2026-03-17,7.493333333333333,ug/L,2.36,fixed_project_cutoff,persistence,4.28,3.213333333333333
+Sammamish,profile buoy,3,2026-03-19,2026-03-22,3.986666666666667,ug/L,2.36,fixed_project_cutoff,persistence,6.726666666666667,2.7399999999999998
+Sammamish,profile buoy,3,2026-05-19,2026-05-22,4.233333333333333,ug/L,2.36,fixed_project_cutoff,persistence,6.853333333333334,2.620000000000001
+Sammamish,profile buoy,3,2026-03-26,2026-03-29,6.686666666666667,ug/L,2.36,fixed_project_cutoff,persistence,4.076666666666667,2.6100000000000003
+Sammamish,profile buoy,3,2026-03-27,2026-03-30,6.766666666666667,ug/L,2.36,fixed_project_cutoff,persistence,4.25,2.5166666666666666
+Sammamish,profile buoy,3,2026-03-02,2026-03-05,5.32,ug/L,2.36,fixed_project_cutoff,persistence,2.8166666666666664,2.503333333333334
+Sammamish,profile buoy,3,2026-03-18,2026-03-21,4.23,ug/L,2.36,fixed_project_cutoff,persistence,6.653333333333333,2.423333333333333
+Sammamish,profile buoy,3,2026-04-02,2026-04-05,4.273333333333333,ug/L,2.36,fixed_project_cutoff,persistence,6.661666666666666,2.3883333333333328
+Sammamish,profile buoy,3,2026-05-10,2026-05-13,7.316666666666666,ug/L,2.36,fixed_project_cutoff,seasonal_average,1.9712680652680654,5.3453986013986015
+Sammamish,profile buoy,3,2026-05-14,2026-05-17,6.898333333333333,ug/L,2.36,fixed_project_cutoff,seasonal_average,1.9712680652680654,4.9270652680652685
+Sammamish,profile buoy,3,2026-05-16,2026-05-19,6.853333333333334,ug/L,2.36,fixed_project_cutoff,seasonal_average,1.9712680652680654,4.8820652680652685
+Sammamish,profile buoy,3,2026-05-20,2026-05-23,5.948333333333333,ug/L,2.36,fixed_project_cutoff,seasonal_average,1.9712680652680654,3.977065268065268
+Sammamish,profile buoy,3,2026-04-09,2026-04-12,6.918333333333333,ug/L,2.36,fixed_project_cutoff,seasonal_average,3.322072463768116,3.596260869565217
+Sammamish,profile buoy,3,2026-05-11,2026-05-14,5.510000000000001,ug/L,2.36,fixed_project_cutoff,seasonal_average,1.9712680652680654,3.5387319347319353
+Sammamish,profile buoy,3,2026-05-17,2026-05-20,5.463333333333334,ug/L,2.36,fixed_project_cutoff,seasonal_average,1.9712680652680654,3.4920652680652684
+Sammamish,profile buoy,3,2026-05-08,2026-05-11,5.458333333333333,ug/L,2.36,fixed_project_cutoff,seasonal_average,1.9712680652680654,3.4870652680652676
+Sammamish,profile buoy,3,2026-05-15,2026-05-18,5.295,ug/L,2.36,fixed_project_cutoff,seasonal_average,1.9712680652680654,3.3237319347319345
+Sammamish,profile buoy,3,2026-05-09,2026-05-12,5.281666666666666,ug/L,2.36,fixed_project_cutoff,seasonal_average,1.9712680652680654,3.310398601398601
+Sammamish,profile buoy,3,2026-04-12,2026-04-15,3.146666666666667,ug/L,2.36,fixed_project_cutoff,random_forest,7.095893333333338,3.949226666666671
+Sammamish,profile buoy,3,2026-05-16,2026-05-19,6.853333333333334,ug/L,2.36,fixed_project_cutoff,random_forest,3.4013499999999994,3.451983333333335
+Sammamish,profile buoy,3,2026-04-09,2026-04-12,6.918333333333333,ug/L,2.36,fixed_project_cutoff,random_forest,3.483799365079362,3.434533968253971
+Sammamish,profile buoy,3,2026-02-07,2026-02-10,2.19,ug/L,2.36,fixed_project_cutoff,random_forest,5.046622222222218,2.8566222222222177
+Sammamish,profile buoy,3,2026-05-14,2026-05-17,6.898333333333333,ug/L,2.36,fixed_project_cutoff,random_forest,4.108383333333333,2.78995
+Sammamish,profile buoy,3,2026-05-10,2026-05-13,7.316666666666666,ug/L,2.36,fixed_project_cutoff,random_forest,4.583922222222223,2.7327444444444433
+Sammamish,profile buoy,3,2026-02-13,2026-02-16,3.2133333333333334,ug/L,2.36,fixed_project_cutoff,random_forest,5.824883333333333,2.61155
+Sammamish,profile buoy,3,2026-05-29,2026-06-01,1.6683333333333332,ug/L,2.36,fixed_project_cutoff,random_forest,4.235954920634916,2.5676215873015833
+Sammamish,profile buoy,3,2026-03-04,2026-03-07,3.6733333333333333,ug/L,2.36,fixed_project_cutoff,random_forest,6.206144444444446,2.5328111111111125
+Sammamish,profile buoy,3,2026-03-14,2026-03-17,7.493333333333333,ug/L,2.36,fixed_project_cutoff,random_forest,5.177534444444443,2.3157988888888905
+Sammamish,profile buoy,5,2026-04-12,2026-04-17,2.4716666666666667,ug/L,2.36,fixed_project_cutoff,persistence,6.918333333333333,4.446666666666666
+Sammamish,profile buoy,5,2026-05-08,2026-05-13,7.316666666666666,ug/L,2.36,fixed_project_cutoff,persistence,3.2716666666666665,4.045
+Sammamish,profile buoy,5,2026-03-17,2026-03-22,3.986666666666667,ug/L,2.36,fixed_project_cutoff,persistence,7.493333333333333,3.5066666666666664
+Sammamish,profile buoy,5,2026-05-26,2026-05-31,2.09,ug/L,2.36,fixed_project_cutoff,persistence,5.246666666666667,3.156666666666667
+Sammamish,profile buoy,5,2026-04-13,2026-04-18,1.9766666666666666,ug/L,2.36,fixed_project_cutoff,persistence,4.833333333333333,2.8566666666666665
+Sammamish,profile buoy,5,2026-05-05,2026-05-10,4.966666666666666,ug/L,2.36,fixed_project_cutoff,persistence,2.2933333333333334,2.6733333333333325
+Sammamish,profile buoy,5,2026-05-17,2026-05-22,4.233333333333333,ug/L,2.36,fixed_project_cutoff,persistence,6.898333333333333,2.665
+Sammamish,profile buoy,5,2026-04-14,2026-04-19,1.6816666666666666,ug/L,2.36,fixed_project_cutoff,persistence,4.251666666666666,2.5699999999999994
+Sammamish,profile buoy,5,2026-05-02,2026-05-07,3.9716666666666662,ug/L,2.36,fixed_project_cutoff,persistence,1.5233333333333334,2.448333333333333
+Sammamish,profile buoy,5,2026-03-14,2026-03-19,6.726666666666667,ug/L,2.36,fixed_project_cutoff,persistence,4.28,2.4466666666666663
+Sammamish,profile buoy,5,2026-05-08,2026-05-13,7.316666666666666,ug/L,2.36,fixed_project_cutoff,seasonal_average,2.0076384976525823,5.309028169014084
+Sammamish,profile buoy,5,2026-05-12,2026-05-17,6.898333333333333,ug/L,2.36,fixed_project_cutoff,seasonal_average,2.0076384976525823,4.890694835680751
+Sammamish,profile buoy,5,2026-05-14,2026-05-19,6.853333333333334,ug/L,2.36,fixed_project_cutoff,seasonal_average,2.0076384976525823,4.845694835680752
+Sammamish,profile buoy,5,2026-05-18,2026-05-23,5.948333333333333,ug/L,2.36,fixed_project_cutoff,seasonal_average,2.0076384976525823,3.940694835680751
+Sammamish,profile buoy,5,2026-04-07,2026-04-12,6.918333333333333,ug/L,2.36,fixed_project_cutoff,seasonal_average,3.1553574879227053,3.7629758454106277
+Sammamish,profile buoy,5,2026-05-09,2026-05-14,5.510000000000001,ug/L,2.36,fixed_project_cutoff,seasonal_average,2.0076384976525823,3.5023615023474184
+Sammamish,profile buoy,5,2026-05-15,2026-05-20,5.463333333333334,ug/L,2.36,fixed_project_cutoff,seasonal_average,2.0076384976525823,3.4556948356807515
+Sammamish,profile buoy,5,2026-05-06,2026-05-11,5.458333333333333,ug/L,2.36,fixed_project_cutoff,seasonal_average,2.0076384976525823,3.4506948356807507
+Sammamish,profile buoy,5,2026-05-13,2026-05-18,5.295,ug/L,2.36,fixed_project_cutoff,seasonal_average,2.0076384976525823,3.2873615023474176
+Sammamish,profile buoy,5,2026-05-07,2026-05-12,5.281666666666666,ug/L,2.36,fixed_project_cutoff,seasonal_average,2.0076384976525823,3.274028169014084
+Sammamish,profile buoy,5,2026-04-12,2026-04-17,2.4716666666666667,ug/L,2.36,fixed_project_cutoff,random_forest,8.291960000000001,5.820293333333335
+Sammamish,profile buoy,5,2026-03-18,2026-03-23,4.426666666666667,ug/L,2.36,fixed_project_cutoff,random_forest,9.948319999999995,5.521653333333329
+Sammamish,profile buoy,5,2026-05-14,2026-05-19,6.853333333333334,ug/L,2.36,fixed_project_cutoff,random_forest,2.8439849206349197,4.009348412698415
+Sammamish,profile buoy,5,2026-03-17,2026-03-22,3.986666666666667,ug/L,2.36,fixed_project_cutoff,random_forest,7.834826666666663,3.848159999999996
+Sammamish,profile buoy,5,2026-02-07,2026-02-12,3.09,ug/L,2.36,fixed_project_cutoff,random_forest,6.851360000000013,3.761360000000013
+Sammamish,profile buoy,5,2026-02-06,2026-02-11,2.6233333333333335,ug/L,2.36,fixed_project_cutoff,random_forest,6.055728888888898,3.4323955555555643
+Sammamish,profile buoy,5,2026-03-03,2026-03-08,4.0200000000000005,ug/L,2.36,fixed_project_cutoff,random_forest,7.412591111111116,3.3925911111111153
+Sammamish,profile buoy,5,2026-05-15,2026-05-20,5.463333333333334,ug/L,2.36,fixed_project_cutoff,random_forest,2.0916700000000024,3.3716633333333315
+Sammamish,profile buoy,5,2026-03-16,2026-03-21,4.23,ug/L,2.36,fixed_project_cutoff,random_forest,7.557405555555556,3.327405555555556
+Sammamish,profile buoy,5,2026-05-08,2026-05-13,7.316666666666666,ug/L,2.36,fixed_project_cutoff,random_forest,4.01828142857143,3.2983852380952365
+Mendota,YSI,1,2025-05-13,2025-05-14,1.823,RFU,1.9735,training_target_85th_percentile,persistence,6.66,4.837
+Mendota,YSI,1,2025-05-07,2025-05-08,3.355,RFU,1.9735,training_target_85th_percentile,persistence,7.702,4.3469999999999995
+Mendota,YSI,1,2025-08-06,2025-08-07,0.978,RFU,1.9735,training_target_85th_percentile,persistence,4.026,3.048
+Mendota,YSI,1,2025-08-05,2025-08-06,4.026,RFU,1.9735,training_target_85th_percentile,persistence,6.881,2.8550000000000004
+Mendota,YSI,1,2025-04-24,2025-04-25,4.239,RFU,1.9735,training_target_85th_percentile,persistence,6.96,2.721
+Mendota,YSI,1,2025-05-08,2025-05-09,5.944,RFU,1.9735,training_target_85th_percentile,persistence,3.355,2.589
+Mendota,YSI,1,2024-04-10,2024-04-11,5.5,RFU,1.9735,training_target_85th_percentile,persistence,2.929,2.571
+Mendota,YSI,1,2025-08-03,2025-08-04,6.355,RFU,1.9735,training_target_85th_percentile,persistence,4.233,2.1220000000000008
+Mendota,YSI,1,2025-05-05,2025-05-06,9.463,RFU,1.9735,training_target_85th_percentile,persistence,7.366,2.0969999999999995
+Mendota,YSI,1,2025-07-05,2025-07-06,2.579,RFU,1.9735,training_target_85th_percentile,persistence,4.661,2.0819999999999994
+Mendota,YSI,1,2025-05-05,2025-05-06,9.463,RFU,1.9735,training_target_85th_percentile,seasonal_average,1.821375,7.6416249999999994
+Mendota,YSI,1,2025-08-04,2025-08-05,6.881,RFU,1.9735,training_target_85th_percentile,seasonal_average,0.6409642857142857,6.240035714285715
+Mendota,YSI,1,2025-05-11,2025-05-12,7.92,RFU,1.9735,training_target_85th_percentile,seasonal_average,1.821375,6.098625
+Mendota,YSI,1,2025-05-01,2025-05-02,7.882,RFU,1.9735,training_target_85th_percentile,seasonal_average,1.821375,6.060625
+Mendota,YSI,1,2025-05-06,2025-05-07,7.702,RFU,1.9735,training_target_85th_percentile,seasonal_average,1.821375,5.880625
+Mendota,YSI,1,2025-05-10,2025-05-11,7.538,RFU,1.9735,training_target_85th_percentile,seasonal_average,1.821375,5.7166250000000005
+Mendota,YSI,1,2025-08-03,2025-08-04,6.355,RFU,1.9735,training_target_85th_percentile,seasonal_average,0.6409642857142857,5.714035714285715
+Mendota,YSI,1,2025-05-04,2025-05-05,7.366,RFU,1.9735,training_target_85th_percentile,seasonal_average,1.821375,5.544625
+Mendota,YSI,1,2025-05-09,2025-05-10,6.985,RFU,1.9735,training_target_85th_percentile,seasonal_average,1.821375,5.163625000000001
+Mendota,YSI,1,2025-05-03,2025-05-04,6.749,RFU,1.9735,training_target_85th_percentile,seasonal_average,1.821375,4.927625
+Mendota,YSI,1,2025-05-05,2025-05-06,9.463,RFU,1.9735,training_target_85th_percentile,random_forest,3.3057866666666587,6.15721333333334
+Mendota,YSI,1,2025-05-11,2025-05-12,7.92,RFU,1.9735,training_target_85th_percentile,random_forest,3.2482833333333274,4.671716666666672
+Mendota,YSI,1,2025-05-01,2025-05-02,7.882,RFU,1.9735,training_target_85th_percentile,random_forest,3.376103333333326,4.505896666666674
+Mendota,YSI,1,2025-05-06,2025-05-07,7.702,RFU,1.9735,training_target_85th_percentile,random_forest,3.3127566666666586,4.389243333333342
+Mendota,YSI,1,2025-05-10,2025-05-11,7.538,RFU,1.9735,training_target_85th_percentile,random_forest,3.223863333333328,4.314136666666672
+Mendota,YSI,1,2025-04-30,2025-05-01,7.669,RFU,1.9735,training_target_85th_percentile,random_forest,3.3687899999999913,4.300210000000009
+Mendota,YSI,1,2025-05-04,2025-05-05,7.366,RFU,1.9735,training_target_85th_percentile,random_forest,3.2918599999999922,4.074140000000007
+Mendota,YSI,1,2025-05-09,2025-05-10,6.985,RFU,1.9735,training_target_85th_percentile,random_forest,3.3495466666666647,3.6354533333333356
+Mendota,YSI,1,2025-04-23,2025-04-24,6.96,RFU,1.9735,training_target_85th_percentile,random_forest,3.353276666666659,3.606723333333341
+Mendota,YSI,1,2025-08-04,2025-08-05,6.881,RFU,1.9735,training_target_85th_percentile,random_forest,3.2988199999999983,3.582180000000002
+Mendota,YSI,3,2025-05-12,2025-05-15,0.481,RFU,1.8116,training_target_85th_percentile,persistence,7.92,7.439
+Mendota,YSI,3,2025-05-13,2025-05-16,0.25,RFU,1.8116,training_target_85th_percentile,persistence,6.66,6.41
+Mendota,YSI,3,2025-08-05,2025-08-08,0.663,RFU,1.8116,training_target_85th_percentile,persistence,6.881,6.218
+Mendota,YSI,3,2025-05-11,2025-05-14,1.823,RFU,1.8116,training_target_85th_percentile,persistence,7.538,5.715
+Mendota,YSI,3,2025-08-04,2025-08-07,0.978,RFU,1.8116,training_target_85th_percentile,persistence,6.355,5.377000000000001
+Mendota,YSI,3,2025-08-01,2025-08-04,6.355,RFU,1.8116,training_target_85th_percentile,persistence,1.664,4.691000000000001
+Mendota,YSI,3,2025-08-02,2025-08-05,6.881,RFU,1.8116,training_target_85th_percentile,persistence,2.544,4.337
+Mendota,YSI,3,2025-05-08,2025-05-11,7.538,RFU,1.8116,training_target_85th_percentile,persistence,3.355,4.183
+Mendota,YSI,3,2025-05-05,2025-05-08,3.355,RFU,1.8116,training_target_85th_percentile,persistence,7.366,4.010999999999999
+Mendota,YSI,3,2025-05-06,2025-05-09,5.944,RFU,1.8116,training_target_85th_percentile,persistence,9.463,3.5189999999999992
+Mendota,YSI,3,2025-05-03,2025-05-06,9.463,RFU,1.8116,training_target_85th_percentile,seasonal_average,1.3042380952380952,8.158761904761905
+Mendota,YSI,3,2025-05-09,2025-05-12,7.92,RFU,1.8116,training_target_85th_percentile,seasonal_average,1.3042380952380952,6.6157619047619045
+Mendota,YSI,3,2025-05-04,2025-05-07,7.702,RFU,1.8116,training_target_85th_percentile,seasonal_average,1.3042380952380952,6.3977619047619045
+Mendota,YSI,3,2025-05-08,2025-05-11,7.538,RFU,1.8116,training_target_85th_percentile,seasonal_average,1.3042380952380952,6.233761904761905
+Mendota,YSI,3,2025-08-02,2025-08-05,6.881,RFU,1.8116,training_target_85th_percentile,seasonal_average,0.6530714285714286,6.2279285714285715
+Mendota,YSI,3,2025-05-02,2025-05-05,7.366,RFU,1.8116,training_target_85th_percentile,seasonal_average,1.3042380952380952,6.061761904761904
+Mendota,YSI,3,2025-08-01,2025-08-04,6.355,RFU,1.8116,training_target_85th_percentile,seasonal_average,0.6530714285714286,5.701928571428572
+Mendota,YSI,3,2025-05-07,2025-05-10,6.985,RFU,1.8116,training_target_85th_percentile,seasonal_average,1.3042380952380952,5.680761904761905
+Mendota,YSI,3,2025-05-01,2025-05-04,6.749,RFU,1.8116,training_target_85th_percentile,seasonal_average,1.3042380952380952,5.444761904761904
+Mendota,YSI,3,2025-05-10,2025-05-13,6.66,RFU,1.8116,training_target_85th_percentile,seasonal_average,1.3042380952380952,5.355761904761905
+Mendota,YSI,3,2025-05-03,2025-05-06,9.463,RFU,1.8116,training_target_85th_percentile,random_forest,3.274286666666667,6.188713333333332
+Mendota,YSI,3,2025-05-08,2025-05-11,7.538,RFU,1.8116,training_target_85th_percentile,random_forest,2.7684200000000008,4.7695799999999995
+Mendota,YSI,3,2025-05-09,2025-05-12,7.92,RFU,1.8116,training_target_85th_percentile,random_forest,3.228220000000002,4.691779999999998
+Mendota,YSI,3,2025-04-29,2025-05-02,7.882,RFU,1.8116,training_target_85th_percentile,random_forest,3.4097733333333378,4.472226666666662
+Mendota,YSI,3,2025-05-04,2025-05-07,7.702,RFU,1.8116,training_target_85th_percentile,random_forest,3.2672733333333337,4.434726666666666
+Mendota,YSI,3,2025-04-28,2025-05-01,7.669,RFU,1.8116,training_target_85th_percentile,random_forest,3.370530000000002,4.298469999999998
+Mendota,YSI,3,2025-05-02,2025-05-05,7.366,RFU,1.8116,training_target_85th_percentile,random_forest,3.281686666666668,4.0843133333333315
+Mendota,YSI,3,2025-08-02,2025-08-05,6.881,RFU,1.8116,training_target_85th_percentile,random_forest,2.9218933333333297,3.9591066666666705
+Mendota,YSI,3,2025-05-07,2025-05-10,6.985,RFU,1.8116,training_target_85th_percentile,random_forest,3.116170000000002,3.868829999999998
+Mendota,YSI,3,2025-05-10,2025-05-13,6.66,RFU,1.8116,training_target_85th_percentile,random_forest,2.7949466666666694,3.865053333333331
+Mendota,YSI,5,2025-05-12,2025-05-17,-0.094,RFU,1.62665,training_target_85th_percentile,persistence,7.92,8.014
+Mendota,YSI,5,2025-05-11,2025-05-16,0.25,RFU,1.62665,training_target_85th_percentile,persistence,7.538,7.288
+Mendota,YSI,5,2025-05-13,2025-05-18,0.038,RFU,1.62665,training_target_85th_percentile,persistence,6.66,6.622
+Mendota,YSI,5,2025-05-10,2025-05-15,0.481,RFU,1.62665,training_target_85th_percentile,persistence,6.985,6.5040000000000004
+Mendota,YSI,5,2025-08-05,2025-08-10,0.935,RFU,1.62665,training_target_85th_percentile,persistence,6.881,5.946
+Mendota,YSI,5,2025-08-04,2025-08-09,0.765,RFU,1.62665,training_target_85th_percentile,persistence,6.355,5.590000000000001
+Mendota,YSI,5,2025-07-31,2025-08-05,6.881,RFU,1.62665,training_target_85th_percentile,persistence,1.478,5.4030000000000005
+Mendota,YSI,5,2025-07-30,2025-08-04,6.355,RFU,1.62665,training_target_85th_percentile,persistence,1.523,4.832000000000001
+Mendota,YSI,5,2025-04-26,2025-05-01,7.669,RFU,1.62665,training_target_85th_percentile,persistence,3.374,4.295
+Mendota,YSI,5,2025-05-09,2025-05-14,1.823,RFU,1.62665,training_target_85th_percentile,persistence,5.944,4.121
+Mendota,YSI,5,2025-05-01,2025-05-06,9.463,RFU,1.62665,training_target_85th_percentile,seasonal_average,0.9444736842105264,8.518526315789472
+Mendota,YSI,5,2025-05-07,2025-05-12,7.92,RFU,1.62665,training_target_85th_percentile,seasonal_average,0.9444736842105264,6.975526315789473
+Mendota,YSI,5,2025-05-02,2025-05-07,7.702,RFU,1.62665,training_target_85th_percentile,seasonal_average,0.9444736842105264,6.757526315789473
+Mendota,YSI,5,2025-05-06,2025-05-11,7.538,RFU,1.62665,training_target_85th_percentile,seasonal_average,0.9444736842105264,6.5935263157894735
+Mendota,YSI,5,2025-05-05,2025-05-10,6.985,RFU,1.62665,training_target_85th_percentile,seasonal_average,0.9444736842105264,6.040526315789474
+Mendota,YSI,5,2025-07-31,2025-08-05,6.881,RFU,1.62665,training_target_85th_percentile,seasonal_average,0.9357826086956521,5.9452173913043485
+Mendota,YSI,5,2025-05-08,2025-05-13,6.66,RFU,1.62665,training_target_85th_percentile,seasonal_average,0.9444736842105264,5.715526315789473
+Mendota,YSI,5,2025-07-30,2025-08-04,6.355,RFU,1.62665,training_target_85th_percentile,seasonal_average,0.9357826086956521,5.419217391304349
+Mendota,YSI,5,2025-04-27,2025-05-02,7.882,RFU,1.62665,training_target_85th_percentile,seasonal_average,2.619428571428571,5.2625714285714285
+Mendota,YSI,5,2025-04-26,2025-05-01,7.669,RFU,1.62665,training_target_85th_percentile,seasonal_average,2.619428571428571,5.049571428571428
+Mendota,YSI,5,2025-05-01,2025-05-06,9.463,RFU,1.62665,training_target_85th_percentile,random_forest,3.9826000000000046,5.480399999999994
+Mendota,YSI,5,2025-05-07,2025-05-12,7.92,RFU,1.62665,training_target_85th_percentile,random_forest,2.5234933333333367,5.396506666666664
+Mendota,YSI,5,2025-05-08,2025-05-13,6.66,RFU,1.62665,training_target_85th_percentile,random_forest,1.891303333333333,4.768696666666667
+Mendota,YSI,5,2025-05-06,2025-05-11,7.538,RFU,1.62665,training_target_85th_percentile,random_forest,2.7890966666666706,4.748903333333329
+Mendota,YSI,5,2025-07-31,2025-08-05,6.881,RFU,1.62665,training_target_85th_percentile,random_forest,2.1752833333333292,4.705716666666671
+Mendota,YSI,5,2025-04-26,2025-05-01,7.669,RFU,1.62665,training_target_85th_percentile,random_forest,3.2304900000000045,4.4385099999999955
+Mendota,YSI,5,2025-07-30,2025-08-04,6.355,RFU,1.62665,training_target_85th_percentile,random_forest,2.0032933333333305,4.35170666666667
+Mendota,YSI,5,2025-06-30,2025-07-05,4.661,RFU,1.62665,training_target_85th_percentile,random_forest,0.7453066666666666,3.915693333333333
+Mendota,YSI,5,2025-06-29,2025-07-04,4.285,RFU,1.62665,training_target_85th_percentile,random_forest,0.420593333333333,3.864406666666667
+Mendota,YSI,5,2025-05-02,2025-05-07,7.702,RFU,1.62665,training_target_85th_percentile,random_forest,3.842636666666674,3.859363333333326

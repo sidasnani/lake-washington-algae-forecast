@@ -1,0 +1,8 @@
+lake,sensor,source_file,rows,first_date,last_date,unique_dates,profiles,exact_duplicate_rows
+Sammamish,profile export,SammamishProfile (1).txt,39723,2022-01-01,2022-12-31,353,1636,0
+Sammamish,profile export,SammamishProfile (2).txt,41549,2023-01-01,2023-12-31,363,1712,0
+Sammamish,profile export,SammamishProfile (3).txt,41446,2024-01-01,2024-12-31,359,1707,0
+Sammamish,profile export,SammamishProfile (4).txt,40967,2025-01-01,2025-12-31,359,1687,0
+Sammamish,profile export,SammamishProfile (5).txt,41592,2026-01-01,2026-12-23,357,1716,0
+Sammamish,profile export,SammamishProfile.txt,30772,2021-01-11,2021-12-31,326,1288,0
+Mendota,Turner and YSI (kept separate),ntl129_1_v16.csv,3996,2006-07-09,2025-11-18,3996,,0

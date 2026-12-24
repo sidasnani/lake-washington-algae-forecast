@@ -1,0 +1,30 @@
+lake,sensor,field,status,near_surface_rows,selected_profiles,minimum_value,maximum_value,source_rows,measurements_present,retained_measurements,excluded_measurements
+Sammamish,profile export,chlorophyll_quality,Good,9686.0,9670.0,,,,,,
+Sammamish,profile export,chlorophyll_quality,Poor,51.0,0.0,,,,,,
+Sammamish,profile export,do_quality,Good,9637.0,9621.0,,,,,,
+Sammamish,profile export,do_quality,Poor,51.0,0.0,,,,,,
+Sammamish,profile export,do_quality,Fair,49.0,49.0,,,,,,
+Sammamish,profile export,temperature_quality,not_assessed,9737.0,9670.0,,,,,,
+Sammamish,profile export,provisional,No,9686.0,9670.0,,,,,,
+Sammamish,profile export,provisional,Yes,51.0,0.0,,,,,,
+Sammamish,profile export,selection,selected closest eligible reading to 1m per profile,9737.0,9670.0,,,,,,
+Sammamish,profile export,chlorophyll_ug_l,daily range,2101.0,9670.0,0.19,26.459999999999997,,,,
+Sammamish,profile export,water_temp_c,daily range,2101.0,9670.0,6.133333333333333,27.736666666666668,,,,
+Sammamish,profile export,dissolved_oxygen_mg_l,daily range,2073.0,9670.0,7.406666666666666,14.418333333333331,,,,
+Sammamish,profile export,daily_date_coverage,missing calendar days within observed span,2157.0,2101.0,56.0,,,,,
+Mendota,turner,chlorophyll_quality_flag,unflagged,,,,,2216.0,2202.0,2202.0,0.0
+Mendota,turner,chlorophyll_quality_flag,C,,,,,316.0,276.0,0.0,276.0
+Mendota,turner,chlorophyll_quality_flag,H,,,,,54.0,54.0,0.0,54.0
+Mendota,turner,summary,period,,,,,2586.0,2532.0,2202.0,330.0
+Mendota,turner,summary,negative retained RFU,,,,,2586.0,2532.0,0.0,0.0
+Mendota,turner,chlorophyll_rfu,raw range,,,0.033,16211.542,2586.0,2532.0,2202.0,330.0
+Mendota,turner,chlorophyll_rfu,retained range,,,0.033,16211.542,2586.0,2532.0,2202.0,330.0
+Mendota,ysi,chlorophyll_quality_flag,unflagged,,,,,1312.0,1256.0,1256.0,0.0
+Mendota,ysi,chlorophyll_quality_flag,C,,,,,172.0,113.0,0.0,113.0
+Mendota,ysi,chlorophyll_quality_flag,E,,,,,1.0,1.0,0.0,1.0
+Mendota,ysi,chlorophyll_quality_flag,G,,,,,11.0,11.0,0.0,11.0
+Mendota,ysi,chlorophyll_quality_flag,H,,,,,116.0,116.0,0.0,116.0
+Mendota,ysi,summary,period,,,,,1612.0,1497.0,1256.0,241.0
+Mendota,ysi,summary,negative retained RFU,,,,,1612.0,1497.0,1.0,0.0
+Mendota,ysi,chlorophyll_rfu,raw range,,,-0.196,15.856,1612.0,1497.0,1256.0,241.0
+Mendota,ysi,chlorophyll_rfu,retained range,,,-0.094,9.463,1612.0,1497.0,1256.0,241.0

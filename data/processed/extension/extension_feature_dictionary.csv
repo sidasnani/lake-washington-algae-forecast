@@ -1,0 +1,18 @@
+field,lakes,units,source,role,status,notes
+date,Washington; Sammamish; Mendota,calendar date,observed date,forecast origin,included,Lake observations are not filled onto unobserved dates.
+lake,Washington; Sammamish; Mendota,label,study metadata,lake identifier,included,Keeps lake-specific series explicit; it is not a measurement.
+chlorophyll_ug_l,Sammamish,ug/L,Sammamish profile export; accepted chlorophyll readings,target and past-only predictor,included,0.8-1.2 m; closest accepted reading to 1.0 m per profile.
+chlorophyll,Washington,ug/L,data/clean_daily.csv,target and past-only predictor,existing reference,Existing Washington cleaned table.
+chlorophyll_rfu,Mendota,RFU,YSI at 0.5 m,target and past-only predictor,included,Blank chlorophyll flags retained; flagged observations have null values.
+lake; sensor; depth_m; unit; quality_flag; inclusion_status,Mendota,labels; labels; m; RFU; flag code; status,cleaned YSI daily series,sensor and quality metadata,included in table; not predictors,YSI and Turner remain separate; C/E/G/H values are excluded.
+water_temp_c (Sammamish); water_temp (Washington),Washington; Sammamish,degrees C,buoy/profile data,candidate predictor,included,Mendota temperature excluded pending verified units and quality metadata.
+dissolved_oxygen_mg_l,Washington; Sammamish,mg/L,buoy/profile data,lake measurement,available; not in shared core,Sammamish daily value uses only profiles with DO quality Good.
+profile_count; mean_depth_m; provisional_profile_count,Sammamish,count; m; count,selected Sammamish profiles,aggregation and audit metadata,included in table; not shared predictors,Provisional profiles are counted but not included in selected chlorophyll.
+tmax_c,Washington; Sammamish,degrees C,"NOAA GHCN-Daily USW00024233, TMAX / 10",weather predictor,included,Sea-Tac is a proxy for both lakes; same-date observed value.
+tmin_c,Washington; Sammamish,degrees C,"NOAA GHCN-Daily USW00024233, TMIN / 10",weather predictor,included,Sea-Tac is a proxy for both lakes; same-date observed value.
+rain_mm,Washington; Sammamish,mm,"NOAA GHCN-Daily USW00024233, PRCP / 10",weather predictor,included,Trace precipitation marker kept separately.
+wind_m_s,Washington; Sammamish,m/s,"NOAA GHCN-Daily USW00024233, AWND / 10",weather predictor,included,Sea-Tac is a proxy for both lakes; same-date observed value.
+rain_trace_reported,Washington; Sammamish,boolean,"NOAA GHCN-Daily USW00024233, PRCP_ATTRIBUTES",weather quality/context,included,True when the source marks trace precipitation; missing source attributes are false to match Washington.
+weather_*_filled_from_previous_day,Washington; Sammamish,boolean,one-day forward fill on reindexed calendar,weather imputation audit,included,A fill flag is true only where a missing value used the prior calendar day.
+month; day_of_year,Washington; Sammamish; Mendota,integer,derived from observed date,calendar predictor,included,Contains no future measurement information.
+Mendota in-file weather and PAR columns,Mendota,unverified,ntl129_1_v16.csv,candidate predictor,excluded pending metadata,No Mendota weather features or external precipitation are included in this pass.

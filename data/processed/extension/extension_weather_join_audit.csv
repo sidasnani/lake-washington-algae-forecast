@@ -1,0 +1,31 @@
+metric,field,value,notes
+station,USW00024233,"SEATTLE TACOMA AIRPORT, WA US",Sea-Tac proxy used by the existing Washington pipeline.
+source_first_date,DATE,1948-01-01,
+source_last_date,DATE,2026-12-02,
+join_start_date,date,2021-01-11,
+join_end_date,date,2026-12-07,
+missing_before_fill,tmax_c,5,"Full calendar span, including dates without lake samples."
+filled_from_previous_day,tmax_c,1,Maximum one consecutive calendar day; full calendar span.
+missing_after_fill,tmax_c,4,"Full calendar span, including dates without lake samples."
+sentinel_count,TMAX,0,GHCN-Daily -9999 sentinel treated as missing.
+missing_before_fill,tmin_c,6,"Full calendar span, including dates without lake samples."
+filled_from_previous_day,tmin_c,2,Maximum one consecutive calendar day; full calendar span.
+missing_after_fill,tmin_c,4,"Full calendar span, including dates without lake samples."
+sentinel_count,TMIN,0,GHCN-Daily -9999 sentinel treated as missing.
+missing_before_fill,rain_mm,11,"Full calendar span, including dates without lake samples."
+filled_from_previous_day,rain_mm,6,Maximum one consecutive calendar day; full calendar span.
+missing_after_fill,rain_mm,5,"Full calendar span, including dates without lake samples."
+sentinel_count,PRCP,0,GHCN-Daily -9999 sentinel treated as missing.
+missing_before_fill,wind_m_s,7,"Full calendar span, including dates without lake samples."
+filled_from_previous_day,wind_m_s,2,Maximum one consecutive calendar day; full calendar span.
+missing_after_fill,wind_m_s,5,"Full calendar span, including dates without lake samples."
+sentinel_count,AWND,0,GHCN-Daily -9999 sentinel treated as missing.
+filled_on_sammamish_observation_dates,tmax_c,1,Counts matched lake-observation dates only.
+missing_on_sammamish_observation_dates,tmax_c,4,Counts matched lake-observation dates only.
+filled_on_sammamish_observation_dates,tmin_c,2,Counts matched lake-observation dates only.
+missing_on_sammamish_observation_dates,tmin_c,4,Counts matched lake-observation dates only.
+filled_on_sammamish_observation_dates,rain_mm,5,Counts matched lake-observation dates only.
+missing_on_sammamish_observation_dates,rain_mm,5,Counts matched lake-observation dates only.
+filled_on_sammamish_observation_dates,wind_m_s,2,Counts matched lake-observation dates only.
+missing_on_sammamish_observation_dates,wind_m_s,5,Counts matched lake-observation dates only.
+washington_reference_rows,data/clean_daily.csv,1978,Existing NOAA-joined Washington table; not rewritten.
